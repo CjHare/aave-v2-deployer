@@ -1,14 +1,33 @@
+
 # Compiler files
 cache/
 out/
+
+# Ignore IDE directories
+.history/
+.idea/
 
 # Ignores development broadcast logs
 !/broadcast
 /broadcast/*/31337/
 /broadcast/**/dry-run/
+/broadcast/*/996353/
+/broadcast/*/657469/
+/broadcast/*/657468/
 
 # Docs
 docs/
 
 # Dotenv file
 .env
+
+# Editior
+.vscode
+
+# lcov
+report/
+lcov.info
+
+# Allow .gas-snapshot only at root
+.gas-snapshot
+!/.gas-snapshot
